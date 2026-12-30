@@ -1,0 +1,6 @@
+{
+  "name": "Skyward Qatar",
+  "description": "An immersive 3D flight simulation exploring a living digital twin of Qatar—from West Bay's skyscrapers and Lusail to The Pearl and Hamad International Airport.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
